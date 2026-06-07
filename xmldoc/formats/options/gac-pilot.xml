@@ -1,0 +1,11 @@
+<para>
+  Pilot name written to the HPPLTPILOT header record.  Defaults to
+  <userinput>UNKNOWN</userinput>, which matches what AFLOS loggers write
+  when no pilot is configured.
+</para>
+<example xml:id="gac_pilot_example">
+  <title>Convert a GPX track to GAC with the pilot name set</title>
+  <para>
+    <userinput>gpsbabel -i gpx -f flight.gpx -o gac,pilot="Jan Novak" -F flight.gac</userinput>
+  </para>
+</example>

@@ -1,0 +1,39 @@
+<para>
+Write-only support for FAI GAC precision flying GPS recordings, the
+IGC-like text format consumed by the scoring software used at FAI General
+Aviation Commission precision flying and rally flying competitions
+(FlightContest, PrecisWin).  GAC files are produced natively by BeHeTec
+AFLOS competition loggers; this format lets training flights recorded
+with ordinary GPS devices or phone apps be scored by the same software.
+</para>
+<section xml:id="fmt_gac_notes">
+<title>GAC Data Format Notes</title>
+<para>
+The emitted header mirrors the record sequence of real AFLOS logger
+files.  Fix (B) records carry time and coordinates in IGC encoding,
+followed by GNSS altitude in feet, ground speed in tenths of knots
+(GSP), true track in degrees (TRT), and a fix accuracy placeholder (FXA),
+as declared by the I record.  Pressure altitude is always 99999 (no
+barometric sensor).  Ground speed and true track use values recorded by
+the GPS device when present, otherwise they are computed from consecutive
+fixes.  Lines are CRLF-terminated.
+</para>
+<para>
+Real loggers close the recording with a cryptographic G security record
+proving the track was not tampered with.  A converter cannot produce a
+valid signature, so GPSBabel writes an openly-invalid placeholder;
+converted tracks are suitable for training and analysis but cannot pass
+anti-tampering validation where an organizer enforces it.
+</para>
+<para>
+If the input contains multiple tracks, all fixes are written
+sequentially into the single recording.
+</para>
+</section>
+<section xml:id="fmt_gac_example">
+<title>Converting to GAC format</title>
+<example xml:id="gac-write">
+  <title>Command showing GPX to GAC conversion with pilot metadata</title>
+  <para><userinput>gpsbabel -i gpx -f flight.gpx -o gac,pilot="Jan Novak",aircraftid=OK-ABC -F flight.gac</userinput></para>
+</example>
+</section>

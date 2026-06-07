@@ -44,6 +44,7 @@
 #include "dg-388.h"            // for Dg388Format
 #include "exif.h"              // for ExifFormat
 #include "format.h"            // for Format
+#include "gac.h"               // for GacFormat
 #include "garmin.h"            // for GarminFormat
 #include "garmin_fit.h"        // for GarminFitFormat
 #include "garmin_gpi.h"        // for GarminGPIFormat
@@ -253,6 +254,14 @@ struct Vecs::Impl {
       "HTML Output",
       "html",
       nullptr,
+    },
+    {
+      nullptr,
+      "gac",
+      "FAI GAC Precision Flying Recording",
+      "gac",
+      nullptr,
+      &fmtfactory<GacFormat>
     },
     {
       &igc_fmt,

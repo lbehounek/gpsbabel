@@ -8,6 +8,7 @@ file	--rw--	iblue747	csv	Data Logger iBlue747 csv
 file	--rw--	iblue757	csv	Data Logger iBlue757 csv
 file	rw----	exif	jpg	Embedded Exif-GPS data (.jpg)
 file	rwrwrw	shape	shp	ESRI shapefile
+file	---w--	gac	gac	FAI GAC Precision Flying Recording
 file	--rwrw	igc		FAI/IGC Flight Recorder Data Format
 file	-wrw--	garmin_fit	fit	Flexible and Interoperable Data Transfer (FIT) Activity file
 file	rw----	garmin301		Garmin 301 Custom position and heartrate

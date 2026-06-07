@@ -1,0 +1,10 @@
+<para>
+  Aircraft registration written to the HPGIDAIRCRAFTID header record.
+  Defaults to <userinput>UNKNOWN</userinput>.
+</para>
+<example xml:id="gac_aircraftid_example">
+  <title>Convert a GPX track to GAC with the aircraft registration set</title>
+  <para>
+    <userinput>gpsbabel -i gpx -f flight.gpx -o gac,aircraftid=OK-ABC -F flight.gac</userinput>
+  </para>
+</example>

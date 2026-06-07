@@ -71,6 +71,10 @@ File Types (-i and -o options):
 	shape                 ESRI shapefile
 	  name                  Source for name field in .dbf
 	  url                   Source for URL field in .dbf
+	gac                   FAI GAC Precision Flying Recording
+	  pilot                 Pilot name for the HPPLT header record
+	  aircrafttype          Aircraft type for the HPGTY header record
+	  aircraftid            Aircraft registration for the HPGID header record
 	igc                   FAI/IGC Flight Recorder Data Format
 	  timeadj               (integer sec or 'auto') Barograph to GPS time diff
 	  ENL                   (0/1) Engine Noise (ENL; default=1)

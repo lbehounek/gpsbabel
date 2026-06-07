@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gpx xmlns="http://www.topografix.com/GPX/1/1" creator="GPSBabel test" version="1.1">
+<trk><name>gac test flight</name><trkseg>
+<trkpt lat="50.0" lon="13.0"><ele>304.8</ele><time>2026-06-07T10:00:00Z</time></trkpt>
+<trkpt lat="50.0" lon="13.001"><ele>304.8</ele><time>2026-06-07T10:00:01Z</time></trkpt>
+<trkpt lat="50.001" lon="13.001"><ele>152.4</ele><time>2026-06-07T10:00:03Z</time></trkpt>
+<trkpt lat="50.001" lon="13.0"><ele>152.4</ele><time>2026-06-07T10:00:04Z</time></trkpt>
+</trkseg></trk>
+</gpx>

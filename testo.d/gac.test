@@ -1,0 +1,11 @@
+# Test writing FAI GAC precision flying recordings.
+
+rm -f ${TMPDIR}/gac*
+
+# Basic write test: convert GPX track to GAC and compare against golden output.
+gpsbabel -i gpx -f ${REFERENCE}/gac1.gpx -o gac -F ${TMPDIR}/gac1.gac
+compare ${REFERENCE}/gac1_gac.out ${TMPDIR}/gac1.gac
+
+# Header metadata options.
+gpsbabel -i gpx -f ${REFERENCE}/gac1.gpx -o gac,pilot="Jan Novak",aircrafttype=C152,aircraftid=OK-ABC -F ${TMPDIR}/gac2.gac
+compare ${REFERENCE}/gac2_gac.out ${TMPDIR}/gac2.gac

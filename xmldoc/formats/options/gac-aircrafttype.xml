@@ -1,0 +1,10 @@
+<para>
+  Aircraft type written to the HPGTYAIRCRAFTTYPE header record.  Defaults
+  to <userinput>UNKNOWN</userinput>.
+</para>
+<example xml:id="gac_aircrafttype_example">
+  <title>Convert a GPX track to GAC with the aircraft type set</title>
+  <para>
+    <userinput>gpsbabel -i gpx -f flight.gpx -o gac,aircrafttype=C152 -F flight.gac</userinput>
+  </para>
+</example>

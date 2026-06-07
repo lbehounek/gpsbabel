@@ -132,6 +132,14 @@ option	shape	name	Source for name field in .dbf	string		0		https://www.gpsbabel.
 
 option	shape	url	Source for URL field in .dbf	string		0		https://www.gpsbabel.org/WEB_DOC_DIR/fmt_shape.html#fmt_shape_o_url
 
+file	---w--	gac	gac	FAI GAC Precision Flying Recording	gac
+	https://www.gpsbabel.org/WEB_DOC_DIR/fmt_gac.html
+option	gac	pilot	Pilot name for the HPPLT header record	string	UNKNOWN			https://www.gpsbabel.org/WEB_DOC_DIR/fmt_gac.html#fmt_gac_o_pilot
+
+option	gac	aircrafttype	Aircraft type for the HPGTY header record	string	UNKNOWN			https://www.gpsbabel.org/WEB_DOC_DIR/fmt_gac.html#fmt_gac_o_aircrafttype
+
+option	gac	aircraftid	Aircraft registration for the HPGID header record	string	UNKNOWN			https://www.gpsbabel.org/WEB_DOC_DIR/fmt_gac.html#fmt_gac_o_aircraftid
+
 file	--rwrw	igc		FAI/IGC Flight Recorder Data Format	igc
 	https://www.gpsbabel.org/WEB_DOC_DIR/fmt_igc.html
 option	igc	timeadj	(integer sec or 'auto') Barograph to GPS time diff	string				https://www.gpsbabel.org/WEB_DOC_DIR/fmt_igc.html#fmt_igc_o_timeadj

@@ -97,6 +97,7 @@ set(ALL_FMTS ${MINIMAL_FMTS}
   dg-100.cc
   dg-388.cc
   exif.cc
+  gac.cc
   garmin_fit.cc
   garmin_gpi.cc
   garmin_txt.cc
@@ -222,6 +223,7 @@ set(HEADERS
   filter_vecs.h
   format.h
   formspec.h
+  gac.h
   garmin.h
   garmin_fit.h
   garmin_fs.h
@@ -399,6 +401,7 @@ set(TESTS
   dop_filter
   duplicate
   exif
+  gac
   garmin_fit
   garmin_g1000
   garmin_gpi
